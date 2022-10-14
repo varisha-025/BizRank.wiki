@@ -42,7 +42,7 @@ BizRank targets to rate these small businesses and allows users to mark their fa
 > * Title (required)
 
 
-## Tech Stack
+### Tech Stack
 Monolithic Architecture for rapid development.
 A monolithic architecture helps us achieve Easier and Faster Development and we have organised our project using the following technologies:
 * **Frontend** - Reactjs and Material UI
