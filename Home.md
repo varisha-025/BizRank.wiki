@@ -1,7 +1,7 @@
 # LLD
 
-* We are using a monolithic architecture as it is good for 
-
+* We are using monolithic architecture.
+* NoSQL databases fit right in this scenario because consistency is not a big issue and majorly, we are reading data and not making complex joins, therefore NoSQL will support horizontal scalability and dynamic schema to satisfy future needs.
 
 ## Database Schema
 ### * Brand
