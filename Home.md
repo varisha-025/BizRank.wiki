@@ -1,4 +1,6 @@
 
+![WhatsApp Image 2022-10-12 at 23 11 59](https://user-images.githubusercontent.com/97738453/195911679-4e02efbf-b42b-4c0a-b1dd-42bf2156bcf1.jpeg)
+
 BizRank targets to rate these small businesses and allows users to mark their favorite brands, share them with their friends and family. Along with that users can search brands having ongoing sale and set a reminder for the upcoming sale on brands. Filtering of brands according to the product categories they sell and sorting them based on ratings and other fields will also be supported by BizRank. This project will be completely open source for developers to make some good contributions. The details of the project are as follows:
 
 # LLD
