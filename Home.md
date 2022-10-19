@@ -5,7 +5,7 @@ BizRank targets to rate these small businesses and allows users to mark their fa
 
 # LLD
 
-* We are using monolithic architecture.
+* Monolithic architecture is used for easier continuous development.
 * NoSQL databases fit right in this scenario because consistency is not a big issue and majorly, we are reading data and not making complex joins, therefore NoSQL will support horizontal scalability and dynamic schema to satisfy future needs.
 
 ## Database Schema
@@ -21,9 +21,9 @@ BizRank targets to rate these small businesses and allows users to mark their fa
 > * Name (required, unique)
 > * Description (required)
 > * Website
-> * Payment Options available (required) (Array of strings)
+> * Payment Options available (required)
 > * Expected Delivery Time (required)
-> * Product Categories (required) (Array of ID of products)
+> * Product Categories (required)
 > * Social Media Handles 
 > * Instagram (url)
 > * Facebook (url)
@@ -46,7 +46,7 @@ BizRank targets to rate these small businesses and allows users to mark their fa
 Monolithic Architecture for rapid development.
 A monolithic architecture helps us achieve Easier and Faster Development and we have organised our project using the following technologies:
 * **Frontend** - Reactjs and Material UI
-* **Backend** - Nodejs
+* **Backend** - Nodejs and Expressjs
 * **Database** - NoSQL database (MongoDB)
 
 ### Phase 1 (POC phase) -
