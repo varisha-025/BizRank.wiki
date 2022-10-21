@@ -49,7 +49,7 @@ A monolithic architecture helps us achieve Easier and Faster Development and we 
 * **Backend** - Nodejs and Expressjs
 * **Database** - NoSQL database (MongoDB)
 
-### Phase 1 (POC phase) -
+### Phase 1 
 * Implementing authentication using Google OAuth and JWT for users.
 * User can create a brand, personalize it and can manage it for better reach of customers. 
 * User can search for the brands according to the product categories they sell.
